@@ -1,0 +1,20 @@
+{
+  "Group": "Buuz135",
+  "Name": "ThePickaxesPlaceTorches",
+  "Version": "1.0.0",
+  "Description": "Makes all pickaxes place torches by right clicking when having torches selected in the utility slot.",
+  "Authors": [
+    {
+      "Name": "Buuz135"
+    }
+  ],
+  "Website": "https://buuz135.com",
+  "ServerVersion": "*",
+  "Dependencies": {
+    "Hytale:EntityModule": "*"
+  },
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "com.buuz135.thepickaxesplacetorches.Main",
+  "IncludesAssetPack": true
+}

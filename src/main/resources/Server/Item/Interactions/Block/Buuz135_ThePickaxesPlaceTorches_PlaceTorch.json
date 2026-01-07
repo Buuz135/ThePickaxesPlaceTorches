@@ -1,0 +1,10 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemAnimationId": "SwingLeft"
+  },
+  "RunTime": 0.167,
+  "Next": {
+    "Type": "Buuz135_ThePickaxesPlaceTorches_PlaceInteraction"
+  }
+}
